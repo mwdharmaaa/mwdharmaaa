@@ -1,6 +1,5 @@
 # Chrysanthemum Prince
 I code **what i wanna code**. 18 y.o. Indonesian.   
-All my services and products can be found at [www.mwdharmaaa.site](https://www.mwdharmaaa.site).  
 
 <!--
 **mwdhrmaaa/mwdhrmaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
